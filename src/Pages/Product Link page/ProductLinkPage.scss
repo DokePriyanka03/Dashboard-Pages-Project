@@ -1,0 +1,161 @@
+.product-page {
+    padding: 20px;
+    font-family: "Inter", sans-serif;
+  
+    .breadcrumb {
+      display: flex;
+      gap: 8px;
+      font-size: 14px;
+      margin-bottom: 20px;
+  
+      span {
+        color: #8a8a8a;
+      }
+  
+      .arrow {
+        color: #bababa;
+      }
+  
+      .active {
+        font-weight: 600;
+        color: #000;
+      }
+    }
+  
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      margin-bottom: 25px;
+    }
+  
+    .product-select-card {
+      select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        margin-top: 8px;
+      }
+  
+      .required {
+        color: red;
+      }
+  
+      .hint {
+        font-size: 13px;
+        color: #777;
+        margin-top: 8px;
+      }
+    }
+  
+    .product-details-card {
+      display: flex;
+      gap: 25px;
+  
+      .product-img {
+        width: 230px;
+        height: auto;
+        border-radius: 12px;
+      }
+  
+      .details {
+        flex: 1;
+  
+        label {
+          display: block;
+          font-weight: 500;
+          margin-top: 10px;
+          margin-bottom: 6px;
+        }
+  
+        .input-row {
+          display: flex;
+          gap: 12px;
+          margin-bottom: 15px;
+  
+          input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+          }
+  
+          .btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+  
+            &.green {
+              background: #3b7d3b;
+              color: #fff;
+            }
+          }
+        }
+  
+        .note {
+          font-size: 13px;
+          color: #666;
+        }
+      }
+    }
+  
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+  
+      .kpi-card {
+        background: #fff;
+        padding: 25px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  
+        p {
+          font-size: 14px;
+          color: #777;
+        }
+  
+        h2 {
+          font-size: 26px;
+          color: #2b6a2b;
+          margin-top: 5px;
+        }
+      }
+    }
+  
+    .cart-card {
+      label {
+        font-weight: 500;
+      }
+  
+      .input-row {
+        margin-top: 10px;
+        display: flex;
+        gap: 12px;
+  
+        input {
+          flex: 1;
+          padding: 12px;
+          border-radius: 10px;
+          border: 1px solid #ddd;
+        }
+  
+        .btn.green {
+          background: #3b7d3b;
+          color: white;
+        }
+      }
+  
+      .note {
+        font-size: 13px;
+        color: #666;
+        margin-top: 8px;
+      }
+    }
+  }
+  

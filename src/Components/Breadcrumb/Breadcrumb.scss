@@ -1,0 +1,22 @@
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 500;
+  
+    span {
+      color: #8a8a8a;
+    }
+  
+    .arrow {
+      color: #b8b8b8;
+    }
+  
+    .active {
+      color: #000;
+      font-weight: 600;
+    }
+  }
+  

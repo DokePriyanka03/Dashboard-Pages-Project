@@ -1,0 +1,78 @@
+.chat-page {
+    padding: 20px;
+  }
+  
+  .chat-container {
+    background: #fff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    height: 75vh;
+  }
+  
+  .chat-header {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+  
+    h3 {
+      margin: 0;
+      font-size: 16px;
+    }
+  
+    span {
+      font-size: 12px;
+      color: green;
+    }
+  }
+  
+  .chat-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .chat-message {
+    max-width: 60%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+  
+  .chat-message.patient {
+    background: #f1f1f1;
+    align-self: flex-start;
+  }
+  
+  .chat-message.doctor {
+    background: #2e7d32;
+    color: #fff;
+    align-self: flex-end;
+  }
+  
+  .chat-footer {
+    display: flex;
+    padding: 12px;
+    border-top: 1px solid #eee;
+    gap: 10px;
+  
+    input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      outline: none;
+    }
+  
+    button {
+      background: #2e7d32;
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  }
+  
