@@ -1,0 +1,145 @@
+.earning-history-page {
+    padding: 20px;
+    font-family: "Inter", sans-serif;
+  
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #8b8b8b;
+      font-size: 14px;
+      margin-bottom: 25px;
+  
+      .arrow {
+        color: #999;
+      }
+    }
+  
+    .earning-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  
+      .header-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+  
+        h3 {
+          font-size: 18px;
+          font-weight: 600;
+        }
+  
+        .controls {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+  
+          .search {
+            width: 220px;
+            padding: 10px 12px;
+            border: 1px solid #e2e2e2;
+            border-radius: 8px;
+            background: #f7f7f7;
+          }
+  
+          .icon-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            border: 1px solid #e2e2e2;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+  
+            &:hover {
+              background: #f3f3f3;
+            }
+          }
+        }
+      }
+  
+      table {
+        width: 100%;
+        border-collapse: collapse;
+  
+        th {
+          text-align: left;
+          padding: 10px 0;
+          font-size: 14px;
+          font-weight: 600;
+          color: #555;
+        }
+  
+        td {
+          padding: 12px 0;
+          font-size: 14px;
+          border-top: 1px solid #f0f0f0;
+        }
+  
+        .product-cell {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          position: relative;
+  
+          img {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+          }
+  
+          .new-badge {
+            background: #ffcc00;
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-size: 11px;
+            margin-left: 8px;
+          }
+        }
+  
+        .status {
+          font-weight: 600;
+  
+          &.paid {
+            color: #2b8a3e;
+          }
+  
+          &.pending {
+            color: #d9534f;
+          }
+        }
+      }
+  
+      .pagination {
+        margin-top: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+  
+        .paging {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+  
+          button {
+            width: 32px;
+            height: 32px;
+            border: 1px solid #ddd;
+            background: #fff;
+            border-radius: 6px;
+            cursor: pointer;
+  
+            &:hover {
+              background: #f1f1f1;
+            }
+          }
+        }
+      }
+    }
+  }
+  

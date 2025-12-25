@@ -1,0 +1,56 @@
+.affiliate-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+  
+  .affiliate-modal {
+    background: #fff;
+    width: 420px;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+  }
+  
+  .modal-image {
+    width: 160px;
+    margin-bottom: 20px;
+  }
+  
+  .affiliate-modal h2 {
+    color: #2f6b3c;
+    margin-bottom: 10px;
+  }
+  
+  .affiliate-modal p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .get-started-btn {
+    width: 100%;
+    background: #2f6b3c;
+    color: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  
